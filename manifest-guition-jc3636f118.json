@@ -1,0 +1,10 @@
+{
+  "name": "FirstPoint Ticker",
+  "version": "1.29.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S31",
+      "parts": [ { "path": "guition-jc3636f118-factory.bin", "offset": 0 } ]
+    }
+  ]
+}
