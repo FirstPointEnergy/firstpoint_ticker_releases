@@ -1,0 +1,10 @@
+{
+  "name": "FirstPoint Ticker",
+  "version": "1.31.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S31",
+      "parts": [ { "path": "esp32s31-touch-lcd-4-3c-factory.bin", "offset": 0 } ]
+    }
+  ]
+}
